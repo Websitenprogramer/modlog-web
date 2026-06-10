@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: modlog
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    disk:
+      name: modlog-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: MODLOG_FILE
+        value: /data/modlog-data.json
+      - key: MOD_SECRET
+        generateValue: true
+      - key: WEB_PASSWORD
+        sync: false

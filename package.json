@@ -1,0 +1,15 @@
+{
+  "name": "modlog-web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "ModLog Dashboard — Vercel (gratis) oder server.js lokal",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.34.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
